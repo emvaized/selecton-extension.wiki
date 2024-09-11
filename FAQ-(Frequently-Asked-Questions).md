@@ -48,3 +48,9 @@ This is set to "18" by default, because rates tend to not change drastically so 
 #### Selecton popup doesn't look right on some websites
 
 * You can try to tick "Apply configs immediately" setting in the extension options to improve compatibility. It will ensure that Selecton loads all settings and styles every time the selection popup is shown (instead of loading them only once on initial load), but it might also increase the effect on performance. 
+
+#### How to open search results in a popup, not leaving the current tab? 
+
+Selecton provides basic on-hover popups for some buttons, such as "Translate" and "Dictionary". 
+
+If you want more functional popups, or you want similar functionality for the search buttons, since version `3.7.9` it is possible to use any other extension to preview Selecton buttons, as they are now just basic links (`<a>` HTML tag). Example of usage [see here](https://github.com/emvaized/selecton-extension/issues/57#issuecomment-2344585748).
