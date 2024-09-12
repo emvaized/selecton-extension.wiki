@@ -45,8 +45,11 @@ This is set to "18" by default, because rates tend to not change drastically so 
 
 * To make this tool work reliably, please highlight only single words or sentences. Highlighter trims text selection within one HTML node – otherwise page layout may be broken when highlight gets restored after page reload.
 
+#### Live translation, dictionary load, currency fetch is not working
+
+* It is possible that some of your installed extensions, or the browser itself, is blocking network requests to other websites from the current page. I will try to fix it in the future by moving network requests to the background script. 
+
 #### How to open search results in a popup, not leaving the current tab? 
 
-Selecton provides basic on-hover popups for some buttons, such as "Translate" and "Dictionary". 
-
+* Selecton provides basic on-hover popups for some buttons, such as "Translate" and "Dictionary". 
 If you want more functional popups, or you want similar functionality for the search buttons, since version `3.7.9` it is possible to use any other extension to preview Selecton buttons, as they are now just basic links (`<a>` HTML tag). Example of usage [see here](https://github.com/emvaized/selecton-extension/issues/57#issuecomment-2344585748).
