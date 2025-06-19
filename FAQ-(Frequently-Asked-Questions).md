@@ -30,6 +30,10 @@ This is set to "18" by default, because rates tend to not change drastically so 
 #### Why extension doesn't work on new tab page?
 > This is basic security limitation in most modern browsers. Browser extension could not execute it's scripts on new tab page (speed dial), as well as on service pages (`chrome://`, `about:`, etc.) and in extensions store.
 
+#### When I click "search" or "translate" button, it opens in the current tab rather than a new one
+
+> The behavior of the search buttons was changed after `3.7.8` update, and they now serve as regular links like those you can typically find on web pages. It was made this way to improve compatibility with other extensions so that they can interact properly with these search buttons, in particular my other extension [Open in Popup Window](https://github.com/emvaized/open-in-popup-window-extension). Most buttons now are `<a>` links with the `target=_blank` parameter, which instructs the browser to open them in a new tab on the left click. If they get opened in the same tab, it might be due to your browser being configured to always open such links in the same tab.
+
 #### Additional search buttons do not show on hovering the Search button?
 
 > Icons for these buttons are fetched from Google. [It is possible](https://github.com/emvaized/selecton-extension/issues/5#issuecomment-830542219) that you have Ad-blocker installed, which blocks all requests to Google services. In this case you would like to use **vertical layout** for custom search panel to get at least labels shown, or visit *Settings > Custom search tooltip* and set your own icon for each option. It may also be that current website blocks all external requests at all, which prevents Selecton from loading favicons.
