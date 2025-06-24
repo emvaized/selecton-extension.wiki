@@ -52,7 +52,7 @@ This is set to "18" by default, because rates tend to not change drastically so 
 
 #### When I click "search" or "translate" button, it opens in the current tab rather than a new one
 
-> The behavior of the search buttons was changed after `3.7.8` update, and they now serve as regular links like those you can typically find on web pages. It was made this way to improve compatibility with other extensions so that they can interact properly with these search buttons, in particular my other extension [Open in Popup Window](https://github.com/emvaized/open-in-popup-window-extension). Most buttons now are `<a>` links with the `target=_blank` parameter, which instructs the browser to open them in a new tab on the left click. If they get opened in the same tab, it might be due to your browser being configured to always open such links in the same tab.
+> The behavior of the search buttons was changed after `3.7.8` update, and they now serve as regular links like those you can typically find on web pages. It was made this way to improve compatibility with other extensions so that they can interact properly with these search buttons, in particular my other extension [Open in Popup Window](https://github.com/emvaized/open-in-popup-window-extension). Most buttons are now regular links (`<a>` tag) with the `target=_blank` parameter, which instructs the browser to open them in a new tab on the left click. If they get opened in the same tab, it might be due to your browser being configured to always open such links in the same tab.
 
 #### How to open search results in a popup, not leaving the current tab? 
 
